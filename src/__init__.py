@@ -1,0 +1,1 @@
+"""Minimal RSI-WBC package."""
